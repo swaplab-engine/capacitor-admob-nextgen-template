@@ -15,7 +15,7 @@ https://github.com/swaplab-engine/capacitor-admob-nextgen-template
 
 4. **Confirmation:** Check the box *`I confirm this is a public GitHub repository`*
 5. **Image Name:** Select `capacitor-build-android-engine`
-6. **Reference (Image Tag):** Select `v2.1.1`
+6. **Reference (Image Tag):** Select `v2.1.2`
 7. Click **`🚀 Upload and Build`**
 
 ---
